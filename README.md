@@ -473,3 +473,8 @@ Python • React.js • FastAPI • Machine Learning • NLP • Computer Vision
 ## 📜 License
 
 This project is intended primarily for academic and educational use. Add an appropriate open-source license if the project is later released publicly.
+
+by Ruban,
+AIDS Department,
+VSB engineering College,
+Karur.
